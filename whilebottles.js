@@ -11,7 +11,6 @@ while (numberOfBottles > 0) {
     console.log(numberOfBottles + " " + bottleWord + " of beer on the wall");
     console.log(numberOfBottles + " " + bottleWord + " of beer.");
     console.log("Take one down, pass it around,");
-
     numberOfBottles--;
 
     console.log(numberOfBottles + " bottles of beer on the wall.");
