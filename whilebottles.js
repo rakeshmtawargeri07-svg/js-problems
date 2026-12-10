@@ -1,7 +1,6 @@
 var numberOfBottles = 99;
 
 while (numberOfBottles > 0) {
-
     var bottleWord = "bottles";
 
     if (numberOfBottles === 1) {
